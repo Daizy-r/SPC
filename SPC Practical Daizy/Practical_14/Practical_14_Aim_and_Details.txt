@@ -1,0 +1,35 @@
+PRACTICAL 14
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Implement a program to generate the Fibonacci series.
+
+CONCEPTS USED / DETAILS
+-----------------------
+for loop with three variables updated every iteration (a, b, c).
+
+SOURCE FILE
+-----------
+Practical_14.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_14.c -o practical_14
+./practical_14
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+10
+
+Sample output:
+0 1 1 2 3 5 8 13 21 34
+
+CONCLUSION
+----------
+Each new term is the sum of the previous two terms; the logic of series generation using loops was understood.

@@ -1,0 +1,42 @@
+PRACTICAL 7
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPTS USED / DETAILS
+-----------------------
+All major operator categories in C. Relational/logical operators return 1 (true) or 0 (false).
+Note: the Inc/Dec line uses i++, ++i, i--, --i inside one printf(); the order of evaluation of function arguments is unspecified in C, so the printed values depend on the compiler (the screenshot in the PDF shows 4 5 4 5).
+
+SOURCE FILE
+-----------
+Practical_7.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_7.c -o practical_7
+./practical_7
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+Arithmetic: 17 7 60 2 2
+Relational: 0 1 1 0 1 0
+Logical: 1 1 0
++= 17
+-= 12
+*= 60
+/= 12
+%= 2
+Inc/Dec: 4 5 4 5
+Bitwise: 4 13 9 -13 24 6
+
+CONCLUSION
+----------
+Arithmetic, relational, logical, assignment, increment/decrement and bitwise operators were implemented and their results displayed.

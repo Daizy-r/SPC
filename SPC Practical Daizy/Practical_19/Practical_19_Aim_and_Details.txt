@@ -1,0 +1,35 @@
+PRACTICAL 19
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPTS USED / DETAILS
+-----------------------
+User-defined function returning 1/0, checking divisors only up to the square root of n.
+
+SOURCE FILE
+-----------
+Practical_19.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_19.c -o practical_19
+./practical_19
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+1 20
+
+Sample output:
+2 3 5 7 11 13 17 19
+
+CONCLUSION
+----------
+A function checks primality and is called for every number in the interval; checking up to sqrt(n) makes it faster.

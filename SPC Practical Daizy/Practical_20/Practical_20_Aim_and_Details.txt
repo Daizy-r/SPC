@@ -1,0 +1,36 @@
+PRACTICAL 20
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Functions, call by value and call by reference (pointers), long return type for factorial.
+
+SOURCE FILE
+-----------
+Practical_20.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_20.c -o practical_20
+./practical_20
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample run:
+Enter n: 2
+Factorial = 2
+Prime = Yes
+Enter two values: 5 4
+Swapped: 4 5
+
+CONCLUSION
+----------
+Functions for factorial, prime check and swap were created. Swap uses pointers so the original variables change (call by reference).

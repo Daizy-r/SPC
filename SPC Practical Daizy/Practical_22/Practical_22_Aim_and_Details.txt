@@ -1,0 +1,44 @@
+PRACTICAL 22
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+CONCEPTS USED / DETAILS
+-----------------------
+1D array traversal, finding max/min, average with type cast, 2D arrays for element-wise matrix addition.
+
+SOURCE FILE
+-----------
+Practical_22.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_22.c -o practical_22
+./practical_22
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+5
+10 20 30 5 6
+2 2
+1 2 3 4
+5 6 7 8
+
+Sample output:
+Total: 71
+Average: 14.20
+Highest: 30
+Lowest: 5
+6 8 
+10 12
+
+CONCLUSION
+----------
+Marks were stored in an array and total, average, highest and lowest computed. A 2D array was used to add two matrices.

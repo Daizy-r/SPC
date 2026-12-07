@@ -1,0 +1,35 @@
+PRACTICAL 12
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Digit extraction using % and /, nested for loops, power computed by repeated multiplication.
+
+SOURCE FILE
+-----------
+Practical_12.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_12.c -o practical_12
+./practical_12
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+153
+
+Sample output:
+Armstrong
+
+CONCLUSION
+----------
+Digits were counted first, each digit raised to that power and summed, then compared with the original number.

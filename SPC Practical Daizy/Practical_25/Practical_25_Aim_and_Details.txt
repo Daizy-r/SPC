@@ -1,0 +1,39 @@
+PRACTICAL 25
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Use array concept to find transpose of a Matrix
+
+CONCEPTS USED / DETAILS
+-----------------------
+2D arrays; transpose obtained by swapping the order of the row and column loops while printing.
+
+SOURCE FILE
+-----------
+Practical_25.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_25.c -o practical_25
+./practical_25
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+2 3
+1 2 3
+4 5 6
+
+Sample output:
+1 4
+2 5
+3 6
+
+CONCLUSION
+----------
+The transpose of an r x c matrix is a c x r matrix, printed by interchanging rows and columns.

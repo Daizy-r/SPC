@@ -1,0 +1,35 @@
+PRACTICAL 28
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program to add two complex numbers using the concept of structures in C.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Structure with real and imaginary parts; add parts separately.
+
+SOURCE FILE
+-----------
+Practical_28.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_28.c -o practical_28
+./practical_28
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+2.5 3.5 4.5 5.5
+
+Sample output:
+7.00 + 9.00i
+
+CONCLUSION
+----------
+Complex numbers were represented with a structure and added part by part; result shown as a + bi.

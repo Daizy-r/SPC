@@ -1,0 +1,36 @@
+PRACTICAL 30
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPTS USED / DETAILS
+-----------------------
+switch-case menu, string.h functions strlen/strcat/strcpy/strcmp; string reversal done manually with a loop (strrev is not standard C).
+
+SOURCE FILE
+-----------
+Practical_30.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_30.c -o practical_30
+./practical_30
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample runs:
+1 / Hello        -> 5
+2 / Hello World  -> HelloWorld
+3 / Hello        -> Hello
+4 / Apple Apple  -> 0
+5 / Hello        -> olleH
+
+CONCLUSION
+----------
+A menu-driven program used strlen, strcat, strcpy and strcmp from string.h, and a loop for reversing the string.

@@ -1,0 +1,32 @@
+PRACTICAL 2
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Single-line (//) and multi-line (/* */) comments, main() as the entry point, semicolons, braces, printf().
+
+SOURCE FILE
+-----------
+Practical_2.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_2.c -o practical_2
+./practical_2
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+Hello, C!
+
+CONCLUSION
+----------
+The program ran without error. Comments are ignored by the compiler, main() is the starting point of execution, and basic syntax (semicolons, braces, printf) was practised.

@@ -1,0 +1,43 @@
+PRACTICAL 29
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Array of structures (struct E e[5]) with an array member (float p[3]) inside each structure.
+
+SOURCE FILE
+-----------
+Practical_29.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_29.c -o practical_29
+./practical_29
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+101 Aman 78.6 89.5 90.57
+102 Karan 88 67.5 94.75
+103 Mohit 56 78 55.75
+104 Ram 99 100 96.5
+105 Sham 98 78.5 89.90
+
+Sample output:
+101 Aman 78.60 89.50 90.57
+102 Karan 88.00 67.50 94.75
+103 Mohit 56.00 78.00 55.75
+104 Ram 99.00 100.00 96.50
+105 Sham 98.00 78.50 89.90
+
+CONCLUSION
+----------
+Five employees were stored using an array of structures, with an array inside the structure for multiple values per employee.

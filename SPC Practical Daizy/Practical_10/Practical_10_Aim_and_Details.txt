@@ -1,0 +1,38 @@
+PRACTICAL 10
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPTS USED / DETAILS
+-----------------------
+else-if ladder (conditions checked top to bottom), switch-case with break and default.
+
+SOURCE FILE
+-----------
+Practical_10.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_10.c -o practical_10
+./practical_10
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+2
+
+Sample output:
+Grade: F
+Fail
+
+(Input 85 gives: Grade: B / Very Good)
+
+CONCLUSION
+----------
+Grade was computed with an else-if ladder and the remark displayed with switch-case. Decision-making statements were understood.

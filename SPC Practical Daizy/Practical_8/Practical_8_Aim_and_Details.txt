@@ -1,0 +1,36 @@
+PRACTICAL 8
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested conditional (ternary) operator ?: and explicit type casting (int)/(float)/(char).
+
+SOURCE FILE
+-----------
+Practical_8.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_8.c -o practical_8
+./practical_8
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+2 3 4
+
+Sample output:
+Max = 4
+5 65 0.67 B
+
+CONCLUSION
+----------
+The ternary operator found the maximum in one statement. Casting a float to int drops the decimal part; explicit casts give the correct result.

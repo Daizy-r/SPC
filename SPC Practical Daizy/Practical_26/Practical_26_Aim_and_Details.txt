@@ -1,0 +1,40 @@
+PRACTICAL 26
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+CONCEPTS USED / DETAILS
+-----------------------
+struct, array of structures, dot operator.
+
+SOURCE FILE
+-----------
+Practical_26.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_26.c -o practical_26
+./practical_26
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+3
+101 Rahul 85.5
+102 Aman 90.75
+103 Karan 78.90
+
+Sample output:
+101 Rahul 85.50
+102 Aman 90.75
+103 Karan 78.90
+
+CONCLUSION
+----------
+A structure groups roll number, name and marks; an array of structures stores many students.

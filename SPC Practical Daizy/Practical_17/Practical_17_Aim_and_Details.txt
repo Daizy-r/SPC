@@ -1,0 +1,43 @@
+PRACTICAL 17
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write the program to print the following pattern:
+1 2 3 4 5 6
+2 4 6 8 10 12
+3 6 9 12 15 18
+4 8 12 16 20 24
+5 10 15 20 25 30
+6 12 18 24 30 36
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested for loops; each value = row number x column number (multiplication table).
+
+SOURCE FILE
+-----------
+Practical_17.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_17.c -o practical_17
+./practical_17
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+1 2 3 4 5 6
+2 4 6 8 10 12
+3 6 9 12 15 18
+4 8 12 16 20 24
+5 10 15 20 25 30
+6 12 18 24 30 36
+
+CONCLUSION
+----------
+The number pattern was printed using nested loops, multiplying row and column numbers.

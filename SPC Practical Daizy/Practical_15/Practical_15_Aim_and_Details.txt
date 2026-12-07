@@ -1,0 +1,35 @@
+PRACTICAL 15
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero
+
+CONCEPTS USED / DETAILS
+-----------------------
+switch-case with grouped (fall-through) case labels; switch on the expression (n > 0) - (n < 0) giving 1, -1 or 0.
+
+SOURCE FILE
+-----------
+Practical_15.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_15.c -o practical_15
+./practical_15
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample run:
+Enter alphabet: a
+Vowel
+Enter number: 5
+Positive
+
+CONCLUSION
+----------
+Switch-case was used for vowel/consonant and positive/negative/zero checks, grouping case labels for upper and lower case vowels.

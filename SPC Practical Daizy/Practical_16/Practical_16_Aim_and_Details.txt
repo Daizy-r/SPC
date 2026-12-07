@@ -1,0 +1,41 @@
+PRACTICAL 16
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a program to print the following patterns: a) and b)
+ a) left-aligned right triangle of stars (6 rows)
+ b) right-aligned triangle of stars (6 rows)
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested for loops; outer loop = rows, inner loops = spaces and stars.
+
+SOURCE FILE
+-----------
+Practical_16.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_16.c -o practical_16
+./practical_16
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * * *
+
+(second pattern is the same triangle aligned to the right)
+
+CONCLUSION
+----------
+Two star patterns were printed with nested loops; extra loops printing spaces aligned the second pattern to the right.

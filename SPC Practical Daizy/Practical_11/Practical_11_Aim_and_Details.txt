@@ -1,0 +1,35 @@
+PRACTICAL 11
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPTS USED / DETAILS
+-----------------------
+while loop, accumulator variable, long long to avoid overflow.
+
+SOURCE FILE
+-----------
+Practical_11.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_11.c -o practical_11
+./practical_11
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+5
+
+Sample output:
+15
+
+CONCLUSION
+----------
+A while loop added numbers from 1 to n. A long long variable avoids overflow of the sum.

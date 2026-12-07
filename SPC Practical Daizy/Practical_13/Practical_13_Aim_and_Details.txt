@@ -1,0 +1,36 @@
+PRACTICAL 13
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPTS USED / DETAILS
+-----------------------
+while loop, % and / operators for digit manipulation, special case of 0.
+
+SOURCE FILE
+-----------
+Practical_13.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_13.c -o practical_13
+./practical_13
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+234
+
+Sample output:
+Digits: 3
+Reverse: 432
+
+CONCLUSION
+----------
+Digits were separated one by one using remainder and division by 10; the zero case was handled.

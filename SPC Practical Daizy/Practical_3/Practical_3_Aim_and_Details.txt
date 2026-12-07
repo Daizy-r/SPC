@@ -1,0 +1,34 @@
+PRACTICAL 3
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPTS USED / DETAILS
+-----------------------
+#define constants, function-like macro with argument (SQ(x)), #include, comments having no effect on output.
+
+SOURCE FILE
+-----------
+Practical_3.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_3.c -o practical_3
+./practical_3
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+PI = 3.14159
+MAX = 100
+Area = 78.54
+
+CONCLUSION
+----------
+The preprocessor replaces every macro name with its value before compilation. Comments have no effect on the output. Macros make code easier to read, reuse and modify.

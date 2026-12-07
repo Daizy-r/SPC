@@ -1,0 +1,35 @@
+PRACTICAL 27
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Create a program to add two distances in inch & feet using the concept of structures.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Structure with feet (int) and inches (float); carry 12 inches into 1 foot.
+
+SOURCE FILE
+-----------
+Practical_27.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_27.c -o practical_27
+./practical_27
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+5 8.5 6 7.8
+
+Sample output:
+12 feet 4.30 inches
+
+CONCLUSION
+----------
+Feet and inches were added separately; if inches reach 12 or more they are converted into one foot.

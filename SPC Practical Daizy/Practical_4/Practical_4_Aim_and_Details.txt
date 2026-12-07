@@ -1,0 +1,38 @@
+PRACTICAL 4
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+CONCEPTS USED / DETAILS
+-----------------------
+scanf() with %s and %d, printf() formatting, character arrays, simple addition.
+
+SOURCE FILE
+-----------
+Practical_4.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_4.c -o practical_4
+./practical_4
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input:
+Daizy 18 80 75 90
+
+Sample output:
+Name: Daizy
+Age: 18
+Marks: 80 75 90
+Total: 245
+
+CONCLUSION
+----------
+Name, age and three marks were read with a single scanf() and printed in a neat format with the proper format specifiers. Formatted input/output in C was understood.

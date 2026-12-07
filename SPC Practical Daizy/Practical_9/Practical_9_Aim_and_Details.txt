@@ -1,0 +1,38 @@
+PRACTICAL 9
+============================================================
+Course  : Structured Programming Concepts (26CSE0105)
+Student : Daizy | Roll No. 2610990992 | 1st Sem, BE (CSE)
+Faculty : Dr. Sunil Gupta
+University: Chitkara University, Punjab
+
+AIM
+---
+Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut + 1/2at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+CONCEPTS USED / DETAILS
+-----------------------
+Mathematical expressions, math.h sqrt(), double data type. (On some compilers link with -lm.)
+
+SOURCE FILE
+-----------
+Practical_9.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_9.c -o practical_9 -lm
+./practical_9
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Sample input (u a t b c p):
+2 3 4 5 6 7
+
+Sample output:
+V = 14.00
+S = 32.00
+T = 62.24
+H = 8.60
+
+CONCLUSION
+----------
+The equations of velocity, distance, expression T and hypotenuse were evaluated using sqrt() from math.h with double precision.
